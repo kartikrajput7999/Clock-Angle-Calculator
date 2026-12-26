@@ -60,3 +60,25 @@ Season: Summer | Temp: 26 C -> Mode: Eco Cool
 
 
 
+
+---
+
+# Question 10 - Combined Access Rights Checker
+
+## Problem Statement
+Decode numeric permission flags using bitwise AND operations.
+
+## Permission Flags
+- 1 = View
+- 2 = Edit
+- 4 = Delete
+
+## Sample Input
+Permission Code: 5
+
+## Sample Output
+Code 5 -> View: Yes | Edit: No | Delete: Yes
+
+## Java File
+AccessRightsChecker.java
+
